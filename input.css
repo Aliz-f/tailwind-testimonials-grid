@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+    /* Breakpoints / Screens */
+
+
+    --font-sans: 'Barlow Semi Condensed', sans-serif;
+}
